@@ -12,11 +12,11 @@ jobs:
 
     steps:
       # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v4
       - name: Setup fhem
         run: |
-          wget -qO - http://debian.fhem.de/archive.key | sudo apt-key add -
-          echo "deb http://debian.fhem.de/nightly/ /" | sudo tee -a /etc/apt/sources.list
+          wget -qO - http://debian.fhem.de/archive.key | gpg --dearmor | sudo tee /usr/share/keyrings/debianfhemde-archive-keyring.gpg > /dev/null
+          echo "deb [signed-by=/usr/share/keyrings/debianfhemde-archive-keyring.gpg] http://debian.fhem.de/nightly/ /" | sudo tee /etc/apt/sources.list.d/fhem.list
           sudo apt-get update -qq
           sudo apt-get install fhem -y
       # Runs a single command using the runners shell
