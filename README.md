@@ -1,4 +1,7 @@
 # FhemLogiLinkPDU8P01
+> [!WARNING]
+> Leider hat hat sich meine LogiLink PDU8P01 "verabschiedet" (defektes Netzteil). Ich plane keinen Neukauf, kann also nicht mehr auf Probleme testen und nutze die Integration selber nicht mehr. Wenn also jemand übernehmen will gerne. Ich würde dann dieses Repository auf Readonly stellen und auf das neue verweisen.
+
 FHEM Modul for LogiLink PDU8P01 und da vermutlich baugleich für die Intellinet 163682.
 
 ## Installation
